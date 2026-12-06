@@ -13,7 +13,7 @@ Copy this file to a private location and fill in the sections you use. Add stabl
 | Source | Private link, path or connector scope | What to look for |
 | --- | --- | --- |
 | Calendar | | |
-| Email | | |
+| Personal email (when available) | | Broad received/sent discovery, targeted follow-ups and meaningful developments; employer email excluded by default |
 | Documents and trackers | | |
 | Project activity | | |
 | Other | | |
@@ -21,6 +21,7 @@ Copy this file to a private location and fill in the sections you use. Add stabl
 ## Discovery and optional evidence
 
 - Discovery scope and any exclusions —
+- Email scope and exclusions — authorized personal accounts, any excluded categories or folders; include sent and archived correspondence where available.
 - Past chat scope, if enabled —
 - Optional local evidence folder or week-specific paths — e.g. `local-evidence/YYYY-MM-DD/`, relative to this private profile, using the review week's start date.
 - Optional Work reflection — current-job experiences the user chooses to share; explicitly authorized, non-confidential source scope (if any); otherwise discussion only. No routine workplace status report is required.
