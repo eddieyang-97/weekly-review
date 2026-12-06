@@ -23,6 +23,7 @@ Copy this file to a private location and fill in the sections you use. Add stabl
 - Discovery scope and any exclusions —
 - Past chat scope, if enabled —
 - Optional local evidence folder or week-specific paths — e.g. `local-evidence/YYYY-MM-DD/`, relative to this private profile, using the review week's start date.
+- Optional Work reflection — current-job experiences the user chooses to share; explicitly authorized, non-confidential source scope (if any); otherwise discussion only. No routine workplace status report is required.
 
 ## Outputs
 
