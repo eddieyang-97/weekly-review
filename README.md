@@ -1,11 +1,13 @@
 # Weekly review
 
-A weekly review workflow in the [Agent Skills format](https://agentskills.io/specification). It gathers evidence, then helps you reflect on the week. Each session uses the sources and tools it can access.
+A weekly review workflow in the [Agent Skills format](https://agentskills.io/specification). It gathers evidence, then helps you reflect on the week. Each session uses the sources and tools it can access. An optional monthly or quarterly review compares completed weekly reviews across a longer period.
 
 1. Load the `weekly-review` skill using the setup for your agent below.
 2. Copy the [blank profile](.agents/skills/weekly-review/references/sources.example.md) to a private location outside this checkout. Fill in your sources and output pointers. You can also put those details in private project instructions.
 3. Ask the agent to **Gather this week's evidence**. Point it to your private profile if needed. The agent starts with the sources it can access and flags gaps in the brief.
 4. When the brief is ready, say **Start reflection**. To resume in another chat, provide the brief or its private link. Approve any proposed external edit by draft and destination.
+
+For a longer-horizon review, ask the agent to **Review the past month** or **Review the past quarter**. You may specify a different date range, a preferred cadence, and optional reminders in your private profile. The skill does not schedule notifications by itself; reminders require a supported scheduling capability and your authorization.
 
 ## Agent setup
 

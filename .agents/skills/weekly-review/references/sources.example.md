@@ -7,6 +7,7 @@ Copy this file to a private location and fill in the sections you use. Add stabl
 - Timezone and week boundaries —
 - Existing weekly review and template —
 - Other standing intentions or open questions —
+- Optional periodic review cadence — monthly / quarterly / on request; reminder preference and timing (if desired; scheduling requires separate authorization and available tools).
 
 ## Recurring sources
 
@@ -35,3 +36,4 @@ Use `chat`, a private file or folder path, or a document link. Add a tab or sect
 | Evidence brief | Chat | |
 | Weekly overview | Chat | |
 | Longer reflection (optional) | | |
+| Periodic review (optional) | Chat | |
